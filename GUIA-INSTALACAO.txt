@@ -1,0 +1,77 @@
+═══════════════════════════════════════════════════════════
+  WE CARE — GESTÃO DE ESTOQUE
+  Guia de Instalação e Teste
+═══════════════════════════════════════════════════════════
+
+────────────────────────────────────────────────────────────
+PARTE 1 — TESTAR NO COMPUTADOR (antes de publicar)
+────────────────────────────────────────────────────────────
+
+1) INSTALE O NODE.JS
+   - Acesse: https://nodejs.org
+   - Baixe a versão "LTS" e instale (avançar, avançar, concluir).
+
+2) DESCOMPACTE O PROJETO
+   - Descompacte o arquivo estoque-pwa.zip em uma pasta.
+
+3) ABRA O TERMINAL NA PASTA
+   - Windows: abra a pasta, clique na barra de endereço,
+     digite  cmd  e pressione Enter.
+   - Mac: abra o Terminal e digite  cd  (espaço) e arraste a
+     pasta para a janela, depois Enter.
+
+4) INSTALE AS DEPENDÊNCIAS (só na primeira vez)
+   Digite e pressione Enter:
+
+       npm install
+
+   Aguarde terminar (1 a 3 minutos).
+
+5) INICIE O APP
+
+       npm start
+
+   O navegador abre sozinho em  http://localhost:3000
+   Pronto! Teste à vontade: lançamentos em lote, exclusão,
+   bazar, roupas, dashboard e o botão "Baixar Tudo (Excel)".
+
+   Para parar: clique no terminal e pressione Ctrl + C.
+
+
+────────────────────────────────────────────────────────────
+PARTE 2 — PUBLICAR NO VERCEL (deixar no ar / instalar no celular)
+────────────────────────────────────────────────────────────
+
+1) Crie conta no GitHub:  https://github.com
+2) Crie um repositório novo (botão +  →  New repository).
+   Nome: estoque-wecare  →  Public  →  Create repository.
+3) Clique em "uploading an existing file" e arraste TODO o
+   CONTEÚDO de dentro da pasta estoque-pwa (as pastas public
+   e src, o package.json, etc.). Depois Commit changes.
+4) Crie conta no Vercel:  https://vercel.com
+   →  Sign Up  →  Continue with GitHub.
+5) Add New  →  Project  →  importe o repositório estoque-wecare.
+6) Não mude nada  →  clique em Deploy. Aguarde 1 a 2 min.
+7) O Vercel gera um link, ex:  estoque-wecare.vercel.app
+
+
+────────────────────────────────────────────────────────────
+PARTE 3 — INSTALAR NO CELULAR ANDROID
+────────────────────────────────────────────────────────────
+
+1) Abra o link do Vercel no Chrome do celular.
+2) Toque nos 3 pontinhos (canto superior direito).
+3) Toque em "Adicionar à tela inicial" / "Instalar app".
+4) O ícone do We Care aparece na tela inicial e abre em
+   tela cheia, como um aplicativo normal.
+
+
+────────────────────────────────────────────────────────────
+IMPORTANTE — BACKUP DOS DADOS
+────────────────────────────────────────────────────────────
+Os dados ficam salvos no próprio celular/navegador onde o app
+é usado. Use o botão "📥 Baixar Tudo (Excel)" de tempos em
+tempos para gerar uma planilha de segurança com todas as abas
+(Alimentos, Bazar, Roupas e Estoque Atual).
+
+═══════════════════════════════════════════════════════════
